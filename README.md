@@ -1,5 +1,11 @@
 # Skylark Courier
 
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/ice-makefun/best-flight-game-20261126-0057/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/ice-makefun/best-flight-game-20261126-0057/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+
+Entered on [make.fun](https://make.fun/bounty/best-flight-game-20261126-0057) — a bush-plane courier game for the "Make the best flight game" bounty.
+
 A bush-plane courier game in a desktop browser. Fly the Skylark over a
 patchwork valley — thread gold rings, drop parcels over Alderford and the
 farms, and bring her home to the Meadowfield runway before the tank runs
